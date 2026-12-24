@@ -1,4 +1,4 @@
-#Conversor de Reais para Dólares
+#Conversor de Reais para Dólares e Euros
 Real =float(input('Digite o valor da sua carteira em R$: '))
 Dolar = Real/5.65
 Euro = Real/6.03
